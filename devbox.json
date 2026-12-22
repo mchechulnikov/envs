@@ -43,7 +43,8 @@
     "lazygit@latest",
     "github:vladar107/claudescope",
     "github:umputun/revdiff",
-    "glow@latest"
+    "glow@latest",
+    "gh@latest"
   ],
   "shell": {
     "init_hook": [
